@@ -1,4 +1,4 @@
-# Blind Robot Parkour
+# Autonomous Robot Parkour
 
 A reinforcement-learning controller for the Unitree A1 quadruped, simulated in MuJoCo and trained with PPO. The robot follows waypoint routes at commanded speeds and crosses hurdles, steps and gaps. The policy sees joint states, body motion and a local terrain height scan; it has no camera.
 
